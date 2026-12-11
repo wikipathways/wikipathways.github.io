@@ -1,7 +1,7 @@
 ---
 common: "F. graminearum"
-latin: "Gibberella zeae"
-bridgedb-code: Gz
+latin: "Fusarium graminearum"
+bridgedb-code: Fg
 ncbi: "5518"
 title: "Fusarium graminearum pathways"
 description:
