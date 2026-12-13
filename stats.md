@@ -82,7 +82,7 @@ tail(combo.df[,2:4],1)
 
 ```
 ##     edits pathways    month
-## 106     5     2218 November
+## 107    13     2218 December
 ```
 
 
